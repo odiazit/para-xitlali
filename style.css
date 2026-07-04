@@ -1,0 +1,382 @@
+/* ===========================
+   ESTILOS GENERALES
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#fefaf5,#f7efe4);
+    overflow:hidden;
+    color:#444;
+    height:100vh;
+}
+
+#particles{
+    position:fixed;
+    width:100%;
+    height:100%;
+    z-index:-1;
+}
+
+/* ===========================
+        INTRO
+=========================== */
+
+#intro{
+    width:100%;
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    transition:.8s;
+}
+
+#intro h2{
+    margin-top:30px;
+    font-size:42px;
+    font-family:'Great Vibes',cursive;
+    color:#b8860b;
+}
+
+#intro p{
+    margin-top:10px;
+    opacity:.7;
+}
+
+/* ===========================
+        SOBRE
+=========================== */
+
+.envelope{
+
+    width:220px;
+    height:150px;
+
+    background:#d6b27c;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    position:relative;
+
+    transition:.6s;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.2);
+
+}
+
+.envelope:hover{
+
+    transform:scale(1.05);
+
+}
+
+.cover{
+
+    position:absolute;
+
+    width:100%;
+    height:100%;
+
+    background:#c79d60;
+
+    clip-path:polygon(0 0,100% 0,50% 60%);
+
+    transition:.7s;
+
+}
+
+.letterIcon{
+
+    position:absolute;
+
+    width:100%;
+
+    height:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:55px;
+
+}
+
+/* ===========================
+        CARTA
+=========================== */
+
+.hidden{
+
+    display:none;
+
+}
+
+#invitation{
+
+    width:100%;
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.card{
+
+    width:90%;
+    max-width:760px;
+
+    background:white;
+
+    padding:45px;
+
+    border-radius:20px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.15);
+
+    text-align:center;
+
+    animation:fade .8s;
+
+}
+
+.card h1{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:55px;
+
+    color:#b8860b;
+
+}
+
+.card h3{
+
+    margin-top:10px;
+
+    font-weight:400;
+
+}
+
+.typing{
+
+    margin-top:30px;
+
+    line-height:1.8;
+
+    font-size:18px;
+
+}
+
+.card h2{
+
+    margin-top:35px;
+
+    color:#9b6b00;
+
+}
+
+/* ===========================
+        FECHAS
+=========================== */
+
+.dates{
+
+    margin-top:25px;
+
+    display:flex;
+
+    gap:20px;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+}
+
+.dateBtn{
+
+    width:160px;
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:15px;
+
+    cursor:pointer;
+
+    font-size:17px;
+
+    background:#fff8ef;
+
+    transition:.35s;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+}
+
+.dateBtn:hover{
+
+    transform:translateY(-6px);
+
+    background:#ffe8c6;
+
+}
+
+/* ===========================
+        BOTONES
+=========================== */
+
+.buttons{
+
+    margin-top:40px;
+
+    position:relative;
+
+    height:90px;
+
+}
+
+#yes,#no{
+
+    padding:15px 35px;
+
+    border:none;
+
+    border-radius:40px;
+
+    cursor:pointer;
+
+    font-size:17px;
+
+    position:absolute;
+
+    transition:.35s;
+
+}
+
+#yes{
+
+    left:35%;
+
+    background:#d4af37;
+
+    color:white;
+
+}
+
+#yes:hover{
+
+    transform:scale(1.1);
+
+}
+
+#no{
+
+    right:35%;
+
+    background:#d9d9d9;
+
+}
+
+/* ===========================
+        RESULTADO
+=========================== */
+
+#result{
+
+    margin-top:35px;
+
+    font-size:22px;
+
+    line-height:1.7;
+
+    color:#8b6508;
+
+    font-weight:600;
+
+}
+
+/* ===========================
+        ANIMACIONES
+=========================== */
+
+@keyframes fade{
+
+    from{
+
+        opacity:0;
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ===========================
+        RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+.card{
+
+padding:25px;
+
+}
+
+.card h1{
+
+font-size:42px;
+
+}
+
+.typing{
+
+font-size:16px;
+
+}
+
+.buttons{
+
+height:140px;
+
+}
+
+#yes{
+
+left:50%;
+transform:translateX(-50%);
+top:0;
+
+}
+
+#no{
+
+left:50%;
+transform:translateX(-50%);
+top:70px;
+
+}
+
+}
